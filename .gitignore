@@ -1,0 +1,21 @@
+# Flutter
+build/
+.dart_tool/
+.pub-cache/
+.pub/
+
+# Android
+android/local.properties
+android/app/debug.keystore
+
+# iOS
+ios/Pods/
+ios/Runner.xcworkspace/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS Files
+.DS_Store
+Thumbs.db
